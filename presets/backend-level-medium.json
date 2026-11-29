@@ -1,0 +1,14 @@
+{
+  "name": "backend-level-medium",
+  "description": "Production backend services: clean/hexagonal architecture, API security, auth, PostgreSQL optimization, and Node.js best practices.",
+  "skills": [
+    "backend-dev-guidelines",
+    "api-design-principles",
+    "api-security-best-practices",
+    "auth-implementation-patterns",
+    "postgres-best-practices",
+    "architecture-patterns",
+    "backend-security-coder",
+    "nodejs-best-practices"
+  ]
+}

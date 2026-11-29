@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-test/
+*.tgz
+.priety/
+AGENTS.md
+GEMINI.md
+skills/

@@ -1,0 +1,11 @@
+{
+  "name": "backend-level-low",
+  "description": "Simple, clean backend API fundamentals (Node.js patterns, REST/GraphQL API design, error handling, Zod validation, database design).",
+  "skills": [
+    "nodejs-backend-patterns",
+    "api-patterns",
+    "error-handling-patterns",
+    "zod-validation-expert",
+    "database-design"
+  ]
+}

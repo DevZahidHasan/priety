@@ -1,0 +1,39 @@
+{
+  "name": "@zahidhasan/priety",
+  "version": "1.0.0",
+  "description": "Dynamic agent skill discovery, installation, and registration CLI powered by the bundled skills library.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "priety": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "presets",
+    "skills",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js",
+    "verify:pack": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ai-agents",
+    "skills",
+    "agents-md",
+    "gemini-md",
+    "cli"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

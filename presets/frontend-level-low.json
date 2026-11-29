@@ -1,0 +1,11 @@
+{
+  "name": "frontend-level-low",
+  "description": "Simple, lightweight frontend fundamentals (React, Tailwind CSS, baseline UI, API integration).",
+  "skills": [
+    "frontend-developer",
+    "tailwind-patterns",
+    "react-patterns",
+    "baseline-ui",
+    "frontend-api-integration-patterns"
+  ]
+}

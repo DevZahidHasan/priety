@@ -1,0 +1,11 @@
+{
+  "name": "design-level-low",
+  "description": "Simple, clean UI and visual design fundamentals (minimalist UI, Tailwind design tokens, accessibility, web guidelines).",
+  "skills": [
+    "frontend-design",
+    "minimalist-ui",
+    "tailwind-design-system",
+    "ui-a11y",
+    "web-design-guidelines"
+  ]
+}

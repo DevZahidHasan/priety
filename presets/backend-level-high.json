@@ -1,0 +1,21 @@
+{
+  "name": "backend-level-high",
+  "description": "Full-power distributed systems & backend architecture: DDD, microservices, CQRS, Saga orchestration, security auditing, observability, tracing, and performance.",
+  "skills": [
+    "monopoly",
+    "backend-architect",
+    "backend-dev-guidelines",
+    "architecture-patterns",
+    "domain-driven-design",
+    "microservices-patterns",
+    "cqrs-implementation",
+    "saga-orchestration",
+    "api-security-best-practices",
+    "backend-security-coder",
+    "security-auditor",
+    "postgres-best-practices",
+    "observability-engineer",
+    "distributed-tracing",
+    "performance-engineer"
+  ]
+}

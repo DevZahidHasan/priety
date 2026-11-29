@@ -1,0 +1,14 @@
+{
+  "name": "frontend-level-medium",
+  "description": "Production frontend architecture with Next.js, TanStack Query, Zustand, performance, data contracts, security, and accessibility.",
+  "skills": [
+    "frontend-architecture",
+    "nextjs-best-practices",
+    "tanstack-query-expert",
+    "zustand-store-ts",
+    "react-component-performance",
+    "frontend-data-contracts",
+    "frontend-security-coder",
+    "fixing-accessibility"
+  ]
+}

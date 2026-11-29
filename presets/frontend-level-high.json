@@ -1,0 +1,21 @@
+{
+  "name": "frontend-level-high",
+  "description": "Full-power frontend engineering suite: architecture, App Router, performance, Core Web Vitals, SEO, observability, security, and motion.",
+  "skills": [
+    "frontend-architecture",
+    "frontend-dev-guidelines",
+    "senior-frontend",
+    "nextjs-app-router-patterns",
+    "react-best-practices",
+    "react-component-performance",
+    "frontend-data-contracts",
+    "frontend-optimistic-mutations",
+    "frontend-security-coder",
+    "frontend-observability",
+    "frontend-lighthouse",
+    "frontend-seo",
+    "web-performance-optimization",
+    "fixing-accessibility",
+    "fixing-motion-performance"
+  ]
+}
